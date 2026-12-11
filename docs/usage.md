@@ -34,8 +34,7 @@
 ### 1.2 安装
 
 ```bash
-# 把 <你的仓库地址> 换成实际的 Gitee / GitHub 克隆地址
-git clone <你的仓库地址>
+git clone git@gitee.com:donkzywoo666/foldcheck.git
 cd foldcheck
 
 # 只装依赖

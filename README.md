@@ -53,8 +53,7 @@ FoldCheck 的目标就是把这件事变成一行命令: 给定一个预测结�
 需要 Python >= 3.9。
 
 ```bash
-# 把 <你的仓库地址> 换成实际的 Gitee / GitHub 克隆地址
-git clone <你的仓库地址>
+git clone git@gitee.com:donkzywoo666/foldcheck.git
 cd foldcheck
 
 # 方式一: 只装依赖 (硬依赖只有 numpy)

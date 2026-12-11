@@ -38,11 +38,9 @@ dependencies = ["numpy>=1.21"]
 [project.optional-dependencies]
 plot = ["matplotlib>=3.5"]
 
-# 注意: 建好 Gitee / GitHub 仓库后, 请在这里补上真实的项目主页与仓库地址, 例如:
-# [project.urls]
-# Homepage = "https://github.com/<你的用户名>/foldcheck"
-# Repository = "https://github.com/<你的用户名>/foldcheck"
-# 在此之前不要填占位地址, 否则公开后是一个 404 死链。
+[project.urls]
+Homepage = "https://gitee.com/donkzywoo666/foldcheck"
+Repository = "https://gitee.com/donkzywoo666/foldcheck"
 
 [project.scripts]
 foldcheck = "foldcheck.cli:main"
