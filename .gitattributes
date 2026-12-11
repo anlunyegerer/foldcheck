@@ -1,0 +1,19 @@
+# 统一换行符，避免 Windows 上反复出现 "LF will be replaced by CRLF" 警告，
+# 也避免不同平台协作时产生整文件级的无意义 diff。
+* text=auto
+
+# 明确指定这些文本类型统一用 LF
+*.py    text eol=lf
+*.md    text eol=lf
+*.toml  text eol=lf
+*.txt   text eol=lf
+*.cfg   text eol=lf
+.gitignore    text eol=lf
+.gitattributes text eol=lf
+
+# 二进制文件不做换行符转换
+*.png   binary
+*.jpg   binary
+*.pdb   binary
+*.gz    binary
+*.zip   binary

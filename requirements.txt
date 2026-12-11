@@ -1,0 +1,4 @@
+# FoldCheck 的硬依赖只有 numpy。
+# matplotlib 是可选的 (只有 `foldcheck.report.plot_reliability` 用到):
+#   pip install matplotlib
+numpy>=1.21
