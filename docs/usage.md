@@ -34,7 +34,11 @@
 ### 1.2 安装
 
 ```bash
-git clone git@gitee.com:donkzywoo666/foldcheck.git
+# 从 GitHub 克隆
+git clone https://github.com/anlunyegerer/foldcheck.git
+# 或从 Gitee 克隆（国内访问更快）
+git clone https://gitee.com/donkzywoo666/foldcheck.git
+
 cd foldcheck
 
 # 只装依赖

@@ -39,8 +39,9 @@ dependencies = ["numpy>=1.21"]
 plot = ["matplotlib>=3.5"]
 
 [project.urls]
-Homepage = "https://gitee.com/donkzywoo666/foldcheck"
-Repository = "https://gitee.com/donkzywoo666/foldcheck"
+Homepage = "https://github.com/anlunyegerer/foldcheck"
+Repository = "https://github.com/anlunyegerer/foldcheck"
+Mirror = "https://gitee.com/donkzywoo666/foldcheck"
 
 [project.scripts]
 foldcheck = "foldcheck.cli:main"
