@@ -3,6 +3,11 @@
 **蛋白质结构预测质量评估与置信度校准工具** —— 一个轻量、纯 CPU、只依赖 `numpy` 的命令行工具, 用来评估 AlphaFold / ESMFold 等模型输出的预测结构到底有多准 (RMSD / TM-score / GDT-TS / lDDT), 并检验与校准模型自带的置信度分数 pLDDT (可靠性图、ECE、Brier、AUROC, 以及温度标定与等渗回归后处理)。
 
 > 状态: `0.1.0` (alpha)。**暂无 CI**, 也暂无覆盖率报告; 仓库内提供了完整的 `unittest` 测试套件, 可本地一键运行。
+>
+> 📊 **成果速览**: 打开 [`docs/index.html`](docs/index.html) 可一页看完两张可靠性图与
+> 全部实验指标; 也可直接下载 [`docs/showcase.pdf`](docs/showcase.pdf)。
+> 这两份都是由 `demo_out/` 与 `real_data/` 中的实际运行产物生成的快照 ——
+> 实验数据本身按惯例不入库, 重跑 `examples/run_demo.py` 即可复现。
 
 ---
 
