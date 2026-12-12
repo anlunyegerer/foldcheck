@@ -8,6 +8,9 @@
 > 全部实验指标; 也可直接下载 [`docs/showcase.pdf`](docs/showcase.pdf)。
 > 这两份都是由 `demo_out/` 与 `real_data/` 中的实际运行产物生成的快照 ——
 > 实验数据本身按惯例不入库, 重跑 `examples/run_demo.py` 即可复现。
+>
+> 📄 **课程论文**: [\docs/paper.pdf\](docs/paper.pdf) —— 基于本项目撰写的课程论文全文,
+> 含两张可靠性图、4 张实验数据表与完整结论。
 
 ---
 
